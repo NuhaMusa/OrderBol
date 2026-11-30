@@ -1,0 +1,9 @@
+{
+  "name": "orderbol",
+  "version": "1.0.0",
+  "description": "Voice kirana orders to distributor bills — Scaler x Flow voice-first hackathon",
+  "type": "module",
+  "scripts": { "start": "node src/server.js", "test": "node test/parser.test.js" },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
