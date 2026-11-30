@@ -2,7 +2,7 @@
 
 Kirana shops order stock from their local FMCG distributor (biscuits, soap, atta, detergent) by **phone call or WhatsApp voice note**, in Tamil, Hindi or English mixed: *"Anna, pathu Parle-G chinna packet, anju Surf blue one kilo…"*. Distributor staff then listen and type every order into billing software. OrderBol understands the spoken order, confirms it back to the shopkeeper with prices, asks only about unclear items, and gives the distributor a ready bill. **Shopkeepers change nothing and install nothing.**
 
-Scaler × Flow voice-first hackathon — Round 2 prototype — Team Iconic.
+Scaler × Flow voice-first hackathon — Round 2 prototype — Team Trigram.
 
 ## Run it (one command)
 
